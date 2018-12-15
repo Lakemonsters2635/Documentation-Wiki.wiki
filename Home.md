@@ -9,3 +9,4 @@ Welcome to the Lake Monster Documentation Wiki.  Look here to find the best prac
 # Manage changes:
 * [Synchronize code changes](https://github.com/Lakemonsters2635/Documentation-Wiki/wiki/Repository-Synchronization-Procedures)
 * [Resolve code conflicts](https://github.com/Lakemonsters2635/Documentation-Wiki/wiki/Resolving-code-conflicts)
+![test image](https://github.com/Lakemonsters2635/Documentation-Wiki/blob/master/Images/TestImage1.PNG)
