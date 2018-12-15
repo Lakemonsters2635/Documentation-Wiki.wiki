@@ -1,1 +1,1 @@
-This is a sidebar
+Common Lake Monster software task procedures
