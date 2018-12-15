@@ -1,1 +1,1 @@
-This is a footer
+Lake Monsters Team 2635 http://www.frc2635.org/
