@@ -5,3 +5,6 @@ Welcome to the Lake Monster Documentation Wiki.  Look here to find the best prac
 2. [Create a new github repository](https://github.com/Lakemonsters2635/Documentation-Wiki/wiki/Create-a-new-github-repository)
 
 # Clone project:
+
+# Manage changes:
+
