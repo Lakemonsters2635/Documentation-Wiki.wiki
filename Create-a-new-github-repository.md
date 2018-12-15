@@ -1,0 +1,1 @@
+When you create a new robot program is often desirable to also create a new github repository to manage the corresponding code. Use the following procedure to accomplish this task:
